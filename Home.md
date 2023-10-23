@@ -10,7 +10,7 @@ Data collected for BEACON is obtained from:
 ### **Data Collection**
 - [X] Get Station Metadata
 - [X] Get Station Elements
-- [ ] Get Station Data
+- [X] Get Station Data
 - [ ] Get Station Forecasts
 ### **Data Ingestion**
 - [ ] Create Weather Database
